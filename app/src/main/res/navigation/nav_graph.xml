@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.aplicacionsms.ui.home.HomeFragment"
+        android:label="Inicio"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_chatFragment"
+            app:destination="@id/chatFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_new_message"
+        android:name="com.example.aplicacionsms.ui.newmessage.NewMessageFragment"
+        android:label="Nuevo mensaje"
+        tools:layout="@layout/fragment_new_message" />
+
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.example.aplicacionsms.ui.chat.ChatFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat" />
+
+    <fragment
+        android:id="@+id/spamFragment"
+        android:name="com.example.aplicacionsms.ui.spam.SpamFragment"
+        android:label="Spam"
+        tools:layout="@layout/fragment_spam" />
+</navigation>
